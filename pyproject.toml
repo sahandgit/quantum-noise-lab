@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnoiselab"
+version = "0.1.0"
+description = "Reproducible shot-budgeted quantum error mitigation experiments"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.6"]
+readme = "README.md"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+quantum = ["pennylane>=0.38"]
+
+[project.scripts]
+qnoiselab = "qnoiselab.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

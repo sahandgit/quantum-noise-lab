@@ -1,0 +1,10 @@
+{
+  "framework": "PennyLane",
+  "version": "0.45.1",
+  "backend": "default.mixed",
+  "qubits": 3,
+  "scale": 2,
+  "max_matrix_element_difference": 9.969802761133906e-14,
+  "tolerance": 1e-10,
+  "passed": true
+}
